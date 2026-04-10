@@ -1,0 +1,13 @@
+name: text-processing
+description: "Process and analyze text for patterns, structure, and content quality"
+input_schema:
+  type: object
+  properties:
+    content:
+      type: string
+      description: "The text content to process and analyze"
+    operation:
+      type: string
+      description: "The operation to perform: analyze, extract, transform"
+  required:
+    - content

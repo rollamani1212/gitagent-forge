@@ -1,0 +1,11 @@
+node_modules/
+dist/
+.gitagent/
+.env
+package-lock.json
+
+# Demo-generated agent projects (test output — don't commit)
+reviewer/
+pr-reviewer/
+code-reviewer/
+my-agent/

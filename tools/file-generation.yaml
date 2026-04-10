@@ -1,0 +1,17 @@
+name: file-generation
+description: "Create files and directories with proper structure for GitAgent projects"
+input_schema:
+  type: object
+  properties:
+    path:
+      type: string
+      description: "The file path to create"
+    content:
+      type: string
+      description: "The content to write to the file"
+    type:
+      type: string
+      description: "The type of file: yaml, markdown, javascript, json"
+  required:
+    - path
+    - content

@@ -1,0 +1,13 @@
+name: yaml-validation
+description: "Validate YAML syntax and structure against GitAgent specification schemas"
+input_schema:
+  type: object
+  properties:
+    content:
+      type: string
+      description: "The YAML content to validate"
+    schema:
+      type: string
+      description: "The schema to validate against: agent-yaml, skill-frontmatter, tool-definition"
+  required:
+    - content
